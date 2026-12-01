@@ -38,6 +38,9 @@ brew "git"       # macOS ships Apple git; brew tracks upstream
 brew "node"      # JS and TS language servers plus tooling
 brew "jq"        # JSON processor
 brew "tldr"      # practical man pages
+# Official 7-Zip CLI (`7zz`). Used by the ally-x ROM import: macOS tar (libarchive) fails on
+# some valid GoodTools .7z archives with "Truncated 7-Zip file body".
+brew "sevenzip"
 
 # ---- GUI ----
 cask "iterm2"
